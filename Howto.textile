@@ -1,3 +1,5 @@
+Examples rule! See also *[[Docs]]*.
+
 *JS sample:*
 
 bc.. 	// Basic usage, give only form name or ID
