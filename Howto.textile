@@ -8,7 +8,7 @@ bc.. 	// Basic usage, give only form name or ID
 	// Event callback
 	basicRating.addEvent('click', function (value) {
 		alert("Selected " + value);
-	});
+	}); 
 	
 	// If you want more control, you can use some options
 	var customRating = new MooStarRating({
