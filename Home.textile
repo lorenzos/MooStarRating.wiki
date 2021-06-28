@@ -4,6 +4,6 @@ Go to "*MooTools Forge plugin page*":http://mootools.net/forge/p/moostarrating.
 
 !http://github.com/lorenzos/MooStarRating/raw/master/Graphics/logo.png!
 
-* "*Demo*":http://jsfiddle.net/UJJN7/458/
+* "*Demo*":http://jsfiddle.net/kxnz9316/
 * *[[HowTo]]*
 * *[[Docs]]*
